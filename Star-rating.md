@@ -37,4 +37,11 @@ Other factors such as the paddle_size and note type also influence aim difficult
 [[/Images/PaddleGraph.png]]
 
 ## Speed
-The speed skill in Tau is determined largely the same way as 
+The speed skill in Tau is determined largely the same way as speed in osu. However when it comes to hard beats, they affect speed since it's difficult to quickly switch between beats / hard beats. 
+The speed skill has its own angleBonus which means that spaced streams (which since tau is played on a circle would have more acute angles) would be weighted harder.
+
+[[/Images/SpeedGraph.png]]
+
+The speed bonus itself is calculated by the below formula where x is the time between each note
+
+[[/Images/SpeedBonusForm.png]]
