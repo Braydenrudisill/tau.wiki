@@ -42,6 +42,6 @@ The speed skill has its own angleBonus which means that spaced streams (which si
 
 [[/Images/SpeedGraph.png]]
 
-The speed bonus itself is calculated by the below formula where x is the time between each note
+The speed bonus itself is calculated by the below formula where x is the time between each note, s_bal is a speed balancing constant (40) to tune, and minspeed in the minimum speed required to get a speed bonus, everything else is capped at a bonus of 1
 
 [[/Images/SpeedBonusForm.png]]
