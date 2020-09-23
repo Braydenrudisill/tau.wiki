@@ -16,10 +16,13 @@ Aim in Tau is determined largely by 2 factors:
 
 [[/Images/AngleDistance.png]]
 
+#### Padle Size
 Other factors such as the paddle_size and note type also influence aim difficulty. The bonus below for paddle_size (0-10) is multiplied by each aim strain
 
 [[/Images/PaddleGraph.png]]
 
+#### Jump Angle
 The jump angle as shown in the graph above is found using the inscribed angle theorem 
 
-[[https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTUFv8ZTiNAecitOoJZQAIoeYYiNMd82pjorw&usqp=CAU]]
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTUFv8ZTiNAecitOoJZQAIoeYYiNMd82pjorw&usqp=CAU)
+
