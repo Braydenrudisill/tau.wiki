@@ -11,8 +11,8 @@ r_a and r_s are the speed aim rating and the speed rating respectively (each mul
 ## Aim 
 
 Aim in Tau is determined largely by 2 factors:
-1. The distance between 2 notes 
-2. The Angle required to reach each note
+1. The distance between 2 notes (jump distance)
+2. The Angle required to reach each note (jump angle)
 
 [[/Images/AngleDistance.png]]
 
@@ -23,17 +23,18 @@ The jump angle as shown in the graph above is found using the inscribed angle th
 
 ### Angle Bonus 
 
-The bonus that we give certain angles depends on how hard that type of pattern is to hit. Since hexagon shaped patterns are some of the hardest to hit, the peak of the graph is at 5pi/6 radians. The bonus is the max between a value based on jump distance, and a value based on the angle. This ensures a bonus for hard angles while mainting that "easier" angles aren't worthless
+The bonus that we give certain angles depends on how hard that type of pattern is to hit. Since hexagon shaped patterns are some of the hardest to hit, the peak of the graph is at 5pi/6 radians. The bonus is the max between a value based on jump distance f(x), and a value based on the angle g(x). This ensures a bonus for hard angles while mainting that "easier" angles aren't worthless. 
 
-[[/Images/AngleBonus]]
+[[/Images/AngleBonus.png]]
 
-The formula used to find the above graph 
+The formula used to find the above graph ( S_time is strain time, time between notes in jump ). TravelDistance is the normalized distance between the start and end position of the previous hit object. For notes this would be 0, but for tau sliders, the size of the slider would affect aim. 
 
 [[/Images/AngleFormula.png]]
 
 ### Padle Size
-Other factors such as the paddle_size and note type also influence aim difficulty. The bonus below for paddle_size (0-10) is multiplied by each aim strain
+Other factors such as the paddle_size and note type also influence aim difficulty. The bonus below for paddle_size (0-10) is multiplied by each aim strain. Hard beats are given no aim bonus because you don't have to aim them
 
 [[/Images/PaddleGraph.png]]
 
-
+## Speed
+The speed skill in Tau is determined largely the same way as 
