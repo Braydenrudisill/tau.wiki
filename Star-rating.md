@@ -2,8 +2,8 @@ Star Rating is what determines the difficulty of a map, the higher the SR the ha
 
 # Rating Formula
 
-Star rating is determined by first looking at how difficult certain skills required in the map are
-These skills, speed and aim, are combined using the formula below to determine the overal star rating
+Star rating is determined by first looking at how difficult certain skills required in the map are.
+These skills, speed and aim, are combined using the formula below to determine the overal star rating.
 r_a and r_s are the speed aim rating and the speed rating respectively (each multiplied by a constant)
 
  [[/Images/StarRatingFormula.png]]
@@ -38,6 +38,7 @@ Other factors such as the paddle_size and note type also influence aim difficult
 
 ## Speed
 The speed skill in Tau is determined largely the same way as speed in osu. However when it comes to hard beats, they affect speed since it's difficult to quickly switch between beats / hard beats. For now, hard beats multiply the speed strain for that strain peak by 1.5, but a more in depth system will be made for the final version
+
 The speed skill has its own angleBonus which means that spaced streams (which since tau is played on a circle would have more acute angles) would be weighted harder
 
 [[/Images/SpeedGraph.png]]
