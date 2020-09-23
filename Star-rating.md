@@ -27,7 +27,7 @@ The bonus that we give certain angles depends on how hard that type of pattern i
 
 [[/Images/AngleBonus.png]]
 
-The formula used to find the above graph ( S_time is strain time, time between notes in jump ). TravelDistance is the normalized distance between the start and end position of the previous hit object. For notes this would be 0, but for tau sliders, the size of the slider would affect aim. 
+The formula used to find the above graph ( S_time is strain time, time between notes in jump ). TravelDistance is the normalized distance between the start and end position of the previous hit object. For notes this would be 0, but for tau sliders, the size of the slider would affect aim. Thresh is the floor for how low S_time can get, this is to prevent very low numbers (aka streams), from having an absurdely high aim strain despite not requiring much aim. 
 
 [[/Images/AngleFormula.png]]
 
